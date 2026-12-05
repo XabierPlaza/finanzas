@@ -3,7 +3,7 @@
 <head>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://accounts.google.com https://apis.google.com https://www.gstatic.com https://ssl.gstatic.com; style-src 'self' 'unsafe-inline' https://accounts.google.com; img-src 'self' data: blob: https://*.googleusercontent.com https://www.gstatic.com https://ssl.gstatic.com; connect-src 'self' https://www.googleapis.com https://content.googleapis.com https://accounts.google.com; frame-src https://accounts.google.com https://docs.google.com https://drive.google.com https://content.googleapis.com; font-src 'self' data:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Control de finanzas</title>
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" data-auto="#ffffff">
 <meta name="theme-color" content="#18191f" media="(prefers-color-scheme: dark)" data-auto="#18191f">
@@ -14,8 +14,8 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3.5' fill='%231f4e8c'/><g fill='none' stroke='white' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2.5 13.5h11'/><path d='M4.5 11.5v-2.5M8 11.5V7.5M11.5 11.5V6'/><path d='M3 6.5 6.5 4l2.5 1.5L13 2.5'/><path d='M10.5 2.5H13V5'/></g></svg>">
-  <script type="module" crossorigin src="./assets/index-CP7uS4o7.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DI6GWvrL.css">
+  <script type="module" crossorigin src="./assets/index-BotwyH0b.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BwspFSRm.css">
 </head>
 <body>
 <nav>
@@ -61,10 +61,10 @@
 <div class="shell">
 <aside class="side">
   <nav class="side-nav" id="sideNav" aria-label="Secciones">
-    <a href="#sec-resumen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v8.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19.5z"/></svg>Tu mes</a>
-    <a href="#sec-reparto"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"/></svg>Reparto</a>
-    <a href="#sec-evolucion"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Análisis</a>
-    <a href="#sec-deudas" data-yo-only><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>Deudas</a>
+    <a href="#sec-resumen"><svg class="ic-o" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v8.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19.5z"/></svg><svg class="ic-f" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v8.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19.5z"/></svg>Tu mes</a>
+    <a href="#sec-reparto"><svg class="ic-o" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"/></svg><svg class="ic-f" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"/></svg>Reparto</a>
+    <a href="#sec-evolucion"><svg class="ic-o" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><svg class="ic-f" viewBox="0 0 24 24" aria-hidden="true"><path class="ln" d="m3 17 6-6 4 4 8-8"/><path class="ln" d="M15 7h6v6"/></svg>Análisis</a>
+    <a href="#sec-deudas" data-yo-only><svg class="ic-o" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><svg class="ic-f" viewBox="0 0 24 24" aria-hidden="true"><mask id="mDeu"><rect width="24" height="24" fill="#fff"/><path d="M9 8h6M9 12h6M9 16h3" stroke="#000"/></mask><rect x="5" y="3" width="14" height="18" rx="2.5" mask="url(#mDeu)"/></svg>Deudas</a>
   </nav>
   <div class="news" id="newsSide"><p class="side-title">Avisos del mes</p><div class="news-list" id="notices"></div></div>
   <div class="side-foot" id="footer"></div>
